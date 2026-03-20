@@ -1,0 +1,24 @@
+Role: AI Automation Intern
+About the Role: We are seeking a highly motivated AI Automation Intern to help us build and scale intelligent workflows. You will work on integrating Large Language Models (LLMs) into our internal systems and testing their reliability.
+
+Key Responsibilities:
+
+Develop and deploy automated pipelines using Python and LLM APIs.
+
+Design agentic AI workflows to solve multi-step reasoning tasks.
+
+Conduct fairness testing and implement bias mitigation strategies for NLP models.
+
+Collaborate with software testing teams to ensure AI pipeline robustness.
+
+Requirements:
+
+Pursuing a B.Tech/BS in Computer Science or a related field.
+
+Strong proficiency in Python and software engineering principles.
+
+Hands-on experience with Machine Learning, NLP, and agentic AI frameworks (e.g., LangChain).
+
+Understanding of software testing methodologies.
+
+Familiarity with cloud platforms (AWS/GCP) is a plus.
